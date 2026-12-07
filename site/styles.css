@@ -363,3 +363,8 @@ body[data-theme="gta"] .stage-bars::before, body[data-theme="gta"] .stage-bars::
   .scene-copy { max-width: none; }
   .studio-swatches { top: 6rem; right: auto; left: var(--gutter); }
 }
+
+@media (max-width: 40rem) {
+  .scene-story .pip { --pip: 0.85rem; top: 16%; bottom: auto; right: 8%; }
+  .scene-story .tree { display: none; }
+}
