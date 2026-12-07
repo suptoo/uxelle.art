@@ -352,3 +352,14 @@ body[data-theme="gta"] .stage-bars::before, body[data-theme="gta"] .stage-bars::
   .links a, .hero-links a, .footer nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
   .link-btn { min-height: 2.75rem; }
 }
+
+@media (max-width: 64rem) {
+  .scene-copy { max-width: 32rem; }
+  .studio-swatches { top: 5rem; bottom: auto; }
+  .pip { right: 6%; bottom: 22%; }
+  .chapter-chip { right: var(--gutter); }
+}
+@media (max-width: 40rem) {
+  .scene-copy { max-width: none; }
+  .studio-swatches { top: 6rem; right: auto; left: var(--gutter); }
+}
