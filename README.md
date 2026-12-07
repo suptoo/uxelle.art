@@ -99,3 +99,13 @@ uxelle/
 New styles are welcome. Each one needs tokens, at least 5 signature details, real reference sites and its failure modes. Scanner rules need a test case in `examples/` and a rule entry in `references/06-anti-slop.md`.
 
 MIT © Umor Faruk Supto
+
+## Official website (Cloudflare Pages)
+
+The site for uxelle.art lives in `site/`. It is plain HTML, CSS and JS with no build step.
+
+1. Cloudflare dashboard, Workers & Pages, Create, Pages, Connect to Git, pick `suptoo/uxelle.art`.
+2. Framework preset: None. Build command: leave empty. Build output directory: `site`.
+3. After the first deploy, add the custom domain `uxelle.art` under Custom domains.
+
+Or from a terminal: `npx wrangler pages deploy site --project-name uxelle-art`.
