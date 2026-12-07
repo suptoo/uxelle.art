@@ -368,3 +368,5 @@ body[data-theme="gta"] .stage-bars::before, body[data-theme="gta"] .stage-bars::
   .scene-story .pip { --pip: 0.85rem; top: 16%; bottom: auto; right: 8%; }
   .scene-story .tree { display: none; }
 }
+
+.scene:not(.is-active) { transition-duration: 150ms; }
