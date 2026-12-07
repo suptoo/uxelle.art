@@ -41,6 +41,7 @@
   --story-hero-2: oklch(0.62 0.17 38);
   --story-cheek: oklch(0.78 0.14 20);
   --story-ink:  oklch(0.28 0.04 270);
+  --story-btn:  oklch(0.5 0.17 38);
 
   /* Studio scene */
   --studio-bg:   oklch(0.96 0.015 85);
@@ -172,7 +173,7 @@ body[data-theme="gta"] .stage-bars::before, body[data-theme="gta"] .stage-bars::
 .scene-story .eyebrow { color: var(--story-ink); }
 .t-story { font-family: var(--font-story); font-weight: 600; font-size: var(--t-story); line-height: 0.98; letter-spacing: -0.01em; }
 .scene-story .lede { color: var(--story-ink); }
-.scene-story .btn-primary { background: var(--story-hero-2); color: var(--story-cloud); }
+.scene-story .btn-primary { background: var(--story-btn); color: var(--story-cloud); }
 .scene-story .btn-ghost { color: var(--story-ink); }
 .scene-story .btn-ghost:hover { background: var(--story-cloud); color: var(--story-ink); }
 .chapter-chip { position: absolute; z-index: var(--z-copy); top: clamp(2rem, 7svh, 4rem); right: var(--gutter); padding: var(--space-2) var(--space-4); border-radius: var(--radius-pill); background: var(--story-cloud); color: var(--story-ink); font-family: var(--font-story); font-size: var(--text-sm); }
