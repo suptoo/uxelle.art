@@ -344,3 +344,11 @@ body[data-theme="gta"] .stage-bars::before, body[data-theme="gta"] .stage-bars::
   .scene-copy { padding-right: var(--gutter); }
   .studio-type { top: 22%; }
 }
+
+@media (max-width: 40rem) {
+  .studio-swatches { top: 6rem; bottom: auto; right: auto; left: var(--gutter); }
+  .studio-swatches i { width: 2rem; height: 2rem; }
+  .studio-type { top: 12%; right: 2%; font-size: 12rem; opacity: 0.16; }
+  .links a, .hero-links a, .footer nav a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .link-btn { min-height: 2.75rem; }
+}
