@@ -1,0 +1,26 @@
+{
+  "name": "uxelle",
+  "description": "Production-grade UI/UX design skill: purpose-driven style selection, benchmark audits, designer principles, anti-AI-slop validation loop, signature motion/3D, and competitive validation.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Umor Faruk Supto"
+  },
+  "homepage": "https://uxelle.art",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "frontend",
+    "anti-slop",
+    "responsive",
+    "accessibility",
+    "animation"
+  ],
+  "skills": [
+    "./skills/uxelle",
+    "./skills/uxelle-gta6",
+    "./skills/uxelle-storytale"
+  ],
+  "repository": "https://github.com/umorfaruksupto/uxelle.art"
+}

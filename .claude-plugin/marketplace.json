@@ -1,0 +1,14 @@
+{
+  "name": "uxelle",
+  "owner": {
+    "name": "Umor Faruk Supto"
+  },
+  "plugins": [
+    {
+      "name": "uxelle",
+      "source": "./",
+      "description": "uxelle.art UI skills: core studio-grade design, GTA6-style cinematic game sites, and 3D cartoon storytale sites.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+/* uxelle design tokens — fill from the chosen style in references/01-style-library.md.
+   Every value in the UI must come from here. Name tokens by ROLE, not by hue.
+   Convert to Tailwind with `@theme { ... }` (v4) or theme.extend (v3), or to your token format. */
+
+:root {
+  /* ---------- Colour roles (OKLCH for even steps; hex fine too) ---------- */
+  --color-bg:            oklch(0.985 0.004 85);   /* page */
+  --color-surface:       oklch(1 0 0);            /* cards, sheets */
+  --color-surface-2:     oklch(0.965 0.005 85);   /* subtle fill, hover rows */
+  --color-border:        oklch(0.90 0.006 85);
+  --color-border-strong: oklch(0.80 0.008 85);
+  --color-text:          oklch(0.22 0.01 60);     /* body + headings */
+  --color-text-muted:    oklch(0.48 0.01 60);     /* must still pass 4.5:1 on --color-bg */
+  --color-text-subtle:   oklch(0.60 0.01 60);     /* large text / non-essential only */
+  --color-primary:       oklch(0.55 0.17 41);     /* brand accent — replace; never default indigo */
+  --color-on-primary:    oklch(0.99 0 0);
+  --color-primary-hover: oklch(0.50 0.17 41);
+  --color-focus:         var(--color-primary);
+  --color-success: oklch(0.58 0.13 150);  --color-warning: oklch(0.75 0.15 75);
+  --color-danger:  oklch(0.56 0.19 27);   --color-info:    oklch(0.58 0.12 240);
+
+  /* ---------- Typography ---------- */
+  --font-display: "Instrument Serif", Georgia, serif;          /* from style library */
+  --font-sans:    "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-mono:    "Geist Mono", ui-monospace, monospace;
+  /* modular scale 1.25, fluid at the top end */
+  --text-xs:   0.75rem;    /* 12 */
+  --text-sm:   0.875rem;   /* 14 */
+  --text-base: 1rem;       /* 16 */
+  --text-lg:   1.125rem;   /* 18 */
+  --text-xl:   1.25rem;    /* 20 */
+  --text-2xl:  clamp(1.5rem, 1.3rem + 0.8vw, 1.875rem);
+  --text-3xl:  clamp(1.875rem, 1.5rem + 1.6vw, 2.5rem);
+  --text-4xl:  clamp(2.25rem, 1.6rem + 2.8vw, 3.5rem);
+  --text-5xl:  clamp(2.75rem, 1.8rem + 4.5vw, 5rem);
+  --leading-tight: 1.05; --leading-snug: 1.25; --leading-body: 1.6;
+  --tracking-display: -0.025em; --tracking-label: 0.06em;
+
+  /* ---------- Space (4px grid) ---------- */
+  --space-1: 0.25rem; --space-2: 0.5rem;  --space-3: 0.75rem; --space-4: 1rem;
+  --space-5: 1.25rem; --space-6: 1.5rem;  --space-8: 2rem;    --space-10: 2.5rem;
+  --space-12: 3rem;   --space-16: 4rem;   --space-20: 5rem;   --space-24: 6rem;  --space-32: 8rem;
+  --section-y: clamp(4rem, 3rem + 5vw, 8rem);
+  --container: 75rem;  --measure: 68ch;
+
+  /* ---------- Shape & elevation ---------- */
+  --radius-sm: 6px;  --radius-md: 10px;  --radius-lg: 16px;  --radius-pill: 999px;
+  --shadow-1: 0 1px 2px oklch(0.2 0.01 60 / 0.06);
+  --shadow-2: 0 1px 2px oklch(0.2 0.01 60 / 0.05), 0 4px 12px oklch(0.2 0.01 60 / 0.06);
+  --shadow-3: 0 2px 4px oklch(0.2 0.01 60 / 0.05), 0 12px 32px oklch(0.2 0.01 60 / 0.10);
+  --border-hairline: 1px solid var(--color-border);
+
+  /* ---------- Motion ---------- */
+  --dur-instant: 100ms; --dur-fast: 160ms; --dur-base: 240ms; --dur-slow: 400ms; --dur-reveal: 700ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+
+  /* ---------- Layers ---------- */
+  --z-base: 0; --z-sticky: 10; --z-dropdown: 20; --z-overlay: 40; --z-modal: 50; --z-toast: 60;
+
+  /* ---------- Targets ---------- */
+  --target-min: 44px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: oklch(0.16 0.005 60);  --color-surface: oklch(0.19 0.006 60);  --color-surface-2: oklch(0.22 0.006 60);
+    --color-border: oklch(1 0 0 / 0.08);  --color-border-strong: oklch(1 0 0 / 0.16);
+    --color-text: oklch(0.96 0.004 85);  --color-text-muted: oklch(0.72 0.006 85);  --color-text-subtle: oklch(0.60 0.006 85);
+    --color-primary: oklch(0.70 0.15 41);  --color-on-primary: oklch(0.18 0.01 60);  --color-primary-hover: oklch(0.75 0.15 41);
+  }
+}
+
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; border-radius: var(--radius-sm); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important; animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important; scroll-behavior: auto !important;
+  }
+}
