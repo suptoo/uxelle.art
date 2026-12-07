@@ -10,7 +10,7 @@
 <meta property="og:description" content="Three open Agent Skills: uxelle, uxelle-gta6 and uxelle-storytale. Install with one command.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://uxelle.art/">
-<meta name="theme-color" content="#f6f1e7">
+<meta name="theme-color" content="#120f1c">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +18,7 @@
 <link rel="stylesheet" href="/styles.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"uxelle.art","description":"Open Agent Skills for UI design: uxelle, uxelle-gta6, uxelle-storytale.","codeRepository":"https://github.com/suptoo/uxelle.art","license":"https://opensource.org/licenses/MIT","author":{"@type":"Person","name":"Umor Faruk Supto"}}</script>
 </head>
-<body>
+<body data-theme="gta">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="nav">
@@ -35,71 +35,120 @@
 
 <main id="main">
 
-<section class="hero">
-  <div class="hero-copy">
+<!-- HERO: one stage, three live styles -->
+<section class="stage" id="top" aria-label="Live style preview">
+  <div class="stage-bars" aria-hidden="true"></div>
+
+  <!-- Scene: GTA6 style -->
+  <div class="scene scene-gta is-active" data-scene="gta">
+    <div class="gta-sky" aria-hidden="true"></div>
+    <div class="gta-sun layer" data-depth="10" aria-hidden="true"></div>
+    <div class="gta-city layer city-far" data-depth="18" aria-hidden="true"></div>
+    <div class="gta-city layer city-near" data-depth="34" aria-hidden="true"></div>
+    <svg class="gta-palm palm-l layer" data-depth="52" viewBox="0 0 200 400" aria-hidden="true"><use href="#palm"/></svg>
+    <svg class="gta-palm palm-r layer" data-depth="46" viewBox="0 0 200 400" aria-hidden="true"><use href="#palm"/></svg>
+    <div class="gta-road" aria-hidden="true"></div>
+    <p class="hud hud-tl" aria-hidden="true">LAT 25.7617 N · LON 80.1918 W</p>
+    <p class="hud hud-tr" aria-hidden="true">REC ● 00:00:30</p>
+    <div class="scene-copy">
+      <p class="eyebrow">uxelle-gta6 · cinematic game-launch sites</p>
+      <h1 class="t-gta">Build the<br>trailer.</h1>
+      <p class="lede">Sunset-poster heroes, heavy condensed type and scroll pacing cut like an edit. Original world, original art. Only the mood is borrowed.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#install">Get the skill</a>
+        <a class="btn btn-ghost" href="#skills">See all three</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scene: Storytale -->
+  <div class="scene scene-story" data-scene="story">
+    <div class="story-sky" aria-hidden="true"></div>
+    <div class="cloud cloud-1 layer" data-depth="8" aria-hidden="true"></div>
+    <div class="cloud cloud-2 layer" data-depth="14" aria-hidden="true"></div>
+    <div class="story-sun layer" data-depth="6" aria-hidden="true"></div>
+    <div class="story-hill hill-1 layer" data-depth="16" aria-hidden="true"></div>
+    <div class="story-hill hill-2 layer" data-depth="30" aria-hidden="true"></div>
+    <div class="tree tree-1 layer" data-depth="40" aria-hidden="true"><i></i></div>
+    <div class="tree tree-2 layer" data-depth="48" aria-hidden="true"><i></i></div>
+    <div class="pip layer" data-depth="22" aria-hidden="true">
+      <span class="pip-ear pip-ear-l"></span><span class="pip-ear pip-ear-r"></span>
+      <span class="pip-eye pip-eye-l"><i></i></span><span class="pip-eye pip-eye-r"><i></i></span>
+      <span class="pip-cheek pip-cheek-l"></span><span class="pip-cheek pip-cheek-r"></span>
+      <span class="pip-mouth"></span>
+    </div>
+    <p class="chapter-chip" aria-hidden="true">Chapter 1 · Pip wakes up</p>
+    <div class="scene-copy">
+      <p class="eyebrow">uxelle-storytale · 3D cartoon story sites</p>
+      <h1 class="t-story">Once upon<br>a website.</h1>
+      <p class="lede">A hero who wants something, chapters that scroll like pages, and a static fallback for every scene so the story always reads.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#install">Get the skill</a>
+        <a class="btn btn-ghost" href="#skills">See all three</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scene: Studio -->
+  <div class="scene scene-studio" data-scene="studio">
+    <div class="studio-grid layer" data-depth="6" aria-hidden="true"></div>
+    <div class="studio-type layer" data-depth="26" aria-hidden="true">Aa</div>
+    <div class="studio-swatches layer" data-depth="40" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="studio-rule" aria-hidden="true"><span>Swiss Precision</span><span>Editorial Serif</span><span>Precision Dark</span><span>Quiet Luxury</span></div>
+    <div class="scene-copy">
+      <p class="eyebrow">uxelle · studio-grade UI design</p>
+      <h1 class="t-studio">Design like a studio.<br><em>Validate like an engineer.</em></h1>
+      <p class="lede">Sixteen styles chosen by purpose, a benchmark audit of real competitors, and a scanner that fails the build on slop.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#install">Get the skill</a>
+        <a class="btn btn-ghost" href="#skills">See all three</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="switcher" role="group" aria-label="Preview a style">
+    <button type="button" class="sw is-on" data-set="gta" aria-pressed="true"><span>01</span>GTA6 trailer</button>
+    <button type="button" class="sw" data-set="story" aria-pressed="false"><span>02</span>Storytale</button>
+    <button type="button" class="sw" data-set="studio" aria-pressed="false"><span>03</span>Studio</button>
+  </div>
+  <p class="scroll-cue" aria-hidden="true">Scroll</p>
+</section>
+
+<section class="intro">
+  <div class="intro-lead">
     <p class="eyebrow">Open Agent Skills · MIT licensed</p>
-    <h1>Design like a studio.<br><em>Validate like an engineer.</em></h1>
-    <p class="lede">uxelle teaches coding agents to choose a style on purpose, benchmark real competitors, and run a blocking anti-AI-slop loop before anything ships. Works in Claude Code, Cursor, Codex, Copilot, Gemini CLI and any agent that reads <code>SKILL.md</code>.</p>
+    <h2>One install. Three ways to make an interface look intentional.</h2>
+  </div>
+  <div class="intro-side">
+    <p>Works in Claude Code, Cursor, Codex, Copilot, Gemini CLI and any agent that reads <code>SKILL.md</code>. Every skill ends in the same blocking loop: scan, screenshot, look, fix.</p>
     <div class="cmd" data-copy="npx skills add suptoo/uxelle.art --all">
       <span class="cmd-prompt" aria-hidden="true">$</span>
       <code>npx skills add suptoo/uxelle.art --all</code>
       <button type="button" class="copy" aria-label="Copy install command">Copy</button>
     </div>
-    <p class="hero-links">
-      <a href="https://github.com/suptoo/uxelle.art" rel="noopener">View on GitHub</a>
-      <a href="https://skills.sh/suptoo/uxelle.art" rel="noopener">Find us on skills.sh</a>
-    </p>
+    <p class="hero-links"><a href="https://github.com/suptoo/uxelle.art" rel="noopener">View on GitHub</a><a href="https://www.skills.sh/suptoo/uxelle.art" rel="noopener">skills.sh listing</a></p>
   </div>
-
-  <figure class="machine" aria-label="The eight uxelle stages, from brief to competitive validation">
-    <ol class="machine-list">
-      <li style="--i:0"><span>01</span>Brief</li>
-      <li style="--i:1"><span>02</span>Pick a style</li>
-      <li style="--i:2"><span>03</span>Benchmark</li>
-      <li style="--i:3"><span>04</span>Build</li>
-      <li style="--i:4"><span>05</span>CSS rules</li>
-      <li style="--i:5"><span>06</span>Anti-slop loop</li>
-      <li style="--i:6"><span>07</span>Signature moment</li>
-      <li style="--i:7"><span>08</span>Beat competitors</li>
-    </ol>
-    <figcaption>Eight stages. Stages 5 and 6 are blocking.</figcaption>
-  </figure>
 </section>
 
 <section class="skills" id="skills">
   <header class="section-head">
     <p class="eyebrow">Three skills</p>
-    <h2>One workflow, three personalities.</h2>
+    <h2>Pick the personality.</h2>
   </header>
-
-  <article class="panel panel-core reveal">
-    <div class="panel-text">
-      <p class="tag">uxelle</p>
-      <h3>The studio.</h3>
-      <p>Sixteen production-grade styles, a purpose-by-audience selection matrix, a benchmark audit of famous sites and Dribbble, designer principles as checkable rules, and the scanner that fails the build on slop.</p>
-      <div class="cmd cmd-small" data-copy="npx skills add suptoo/uxelle.art --skill uxelle"><span class="cmd-prompt" aria-hidden="true">$</span><code>npx skills add suptoo/uxelle.art --skill uxelle</code><button type="button" class="copy" aria-label="Copy install command for uxelle">Copy</button></div>
-      <p class="links"><a href="https://skills.sh/suptoo/uxelle.art/uxelle" rel="noopener">skills.sh page</a><a href="https://github.com/suptoo/uxelle.art/tree/main/skills/uxelle" rel="noopener">Source on GitHub</a></p>
-    </div>
-    <div class="panel-art art-core" aria-hidden="true">
-      <div class="swatches"><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="art-type">Aa</p>
-      <p class="art-meta">16 styles · 8 stages · 3 validators</p>
-    </div>
-  </article>
 
   <article class="panel panel-gta reveal">
     <div class="panel-art art-gta" aria-hidden="true">
-      <div class="sun"></div>
-      <div class="skyline"></div>
+      <div class="gta-sky"></div><div class="gta-sun"></div>
+      <div class="gta-city city-far"></div><div class="gta-city city-near"></div>
       <p class="art-title">Coast<br>Run</p>
       <p class="art-date">Concept · Fictional title</p>
     </div>
     <div class="panel-text">
       <p class="tag">uxelle-gta6</p>
       <h3>The trailer.</h3>
-      <p>Cinematic open-world launch sites: sunset-poster heroes, heavy condensed type, cast cards, trailer pacing, countdowns. Inspired by the mood only. Original names, art and copy, with an IP-safety guide built in.</p>
+      <p>Cinematic open-world launch sites: sunset-poster heroes, heavy condensed type, cast cards, trailer pacing and countdowns. Inspired by the mood only, with an IP-safety guide built in.</p>
       <div class="cmd cmd-small" data-copy="npx skills add suptoo/uxelle.art --skill uxelle-gta6"><span class="cmd-prompt" aria-hidden="true">$</span><code>npx skills add suptoo/uxelle.art --skill uxelle-gta6</code><button type="button" class="copy" aria-label="Copy install command for uxelle-gta6">Copy</button></div>
-      <p class="links"><a href="https://skills.sh/suptoo/uxelle.art/uxelle-gta6" rel="noopener">skills.sh page</a><a href="https://github.com/suptoo/uxelle.art/tree/main/skills/uxelle-gta6" rel="noopener">Source on GitHub</a></p>
+      <p class="links"><a href="https://www.skills.sh/suptoo/uxelle.art/uxelle-gta6" rel="noopener">skills.sh page</a><a href="https://github.com/suptoo/uxelle.art/tree/main/skills/uxelle-gta6" rel="noopener">Source on GitHub</a><button type="button" class="link-btn" data-set="gta">Preview live</button></p>
     </div>
   </article>
 
@@ -107,15 +156,29 @@
     <div class="panel-text">
       <p class="tag">uxelle-storytale</p>
       <h3>The storybook.</h3>
-      <p>3D cartoon worlds with a character who wants something. Chapters, scroll choreography, clay and toy materials, and a static fallback for every scene so the story always reads.</p>
+      <p>3D cartoon worlds with a character who wants something. Chapters, scroll choreography, clay and toy materials, and a static fallback for every scene.</p>
       <div class="cmd cmd-small" data-copy="npx skills add suptoo/uxelle.art --skill uxelle-storytale"><span class="cmd-prompt" aria-hidden="true">$</span><code>npx skills add suptoo/uxelle.art --skill uxelle-storytale</code><button type="button" class="copy" aria-label="Copy install command for uxelle-storytale">Copy</button></div>
-      <p class="links"><a href="https://skills.sh/suptoo/uxelle.art/uxelle-storytale" rel="noopener">skills.sh page</a><a href="https://github.com/suptoo/uxelle.art/tree/main/skills/uxelle-storytale" rel="noopener">Source on GitHub</a></p>
+      <p class="links"><a href="https://www.skills.sh/suptoo/uxelle.art/uxelle-storytale" rel="noopener">skills.sh page</a><a href="https://github.com/suptoo/uxelle.art/tree/main/skills/uxelle-storytale" rel="noopener">Source on GitHub</a><button type="button" class="link-btn" data-set="story">Preview live</button></p>
     </div>
     <div class="panel-art art-story" aria-hidden="true">
-      <div class="hill hill-back"></div>
-      <div class="hill hill-front"></div>
-      <div class="blob"><span class="eye"></span><span class="eye"></span></div>
-      <p class="art-chapter">Chapter 1 · Pip wakes up</p>
+      <div class="story-sky"></div><div class="story-sun"></div>
+      <div class="story-hill hill-1"></div><div class="story-hill hill-2"></div>
+      <div class="pip"><span class="pip-ear pip-ear-l"></span><span class="pip-ear pip-ear-r"></span><span class="pip-eye pip-eye-l"><i></i></span><span class="pip-eye pip-eye-r"><i></i></span><span class="pip-cheek pip-cheek-l"></span><span class="pip-cheek pip-cheek-r"></span><span class="pip-mouth"></span></div>
+    </div>
+  </article>
+
+  <article class="panel panel-core reveal">
+    <div class="panel-text">
+      <p class="tag">uxelle</p>
+      <h3>The studio.</h3>
+      <p>Sixteen production-grade styles, a purpose-by-audience selection matrix, a benchmark audit of famous sites, designer principles as checkable rules, and the scanner that fails the build on slop.</p>
+      <div class="cmd cmd-small" data-copy="npx skills add suptoo/uxelle.art --skill uxelle"><span class="cmd-prompt" aria-hidden="true">$</span><code>npx skills add suptoo/uxelle.art --skill uxelle</code><button type="button" class="copy" aria-label="Copy install command for uxelle">Copy</button></div>
+      <p class="links"><a href="https://www.skills.sh/suptoo/uxelle.art/uxelle" rel="noopener">skills.sh page</a><a href="https://github.com/suptoo/uxelle.art/tree/main/skills/uxelle" rel="noopener">Source on GitHub</a><button type="button" class="link-btn" data-set="studio">Preview live</button></p>
+    </div>
+    <div class="panel-art art-core" aria-hidden="true">
+      <div class="swatches"><i></i><i></i><i></i><i></i><i></i></div>
+      <p class="art-type">Aa</p>
+      <p class="art-meta">16 styles · 8 stages · 3 validators</p>
     </div>
   </article>
 </section>
@@ -142,7 +205,7 @@
   <div class="proof-copy">
     <p class="eyebrow">Proof, not promises</p>
     <h2>The scanner fails slop, with line numbers.</h2>
-    <p>Two example pages ship in the repo. One is built from defaults, one from tokens. Same scanner, standard library only.</p>
+    <p>Two example pages ship in the repo. One is built from defaults, one from tokens. Same scanner, standard library only. This very site scores 100/100.</p>
   </div>
   <div class="terminals">
     <figure class="term term-bad">
@@ -182,20 +245,29 @@ SCORE: 100/100  (target &ge; 85)</code></pre>
       <p>Copy <code>skills/*</code> into your agent's skills folder.</p>
     </div>
   </div>
-  <p class="badge-row"><a href="https://skills.sh/suptoo/uxelle.art" rel="noopener"><img src="https://skills.sh/b/suptoo/uxelle.art" alt="skills.sh install count for suptoo/uxelle.art" width="120" height="20" loading="lazy"></a></p>
+  <p class="badge-row"><a href="https://www.skills.sh/suptoo/uxelle.art" rel="noopener"><img src="https://skills.sh/b/suptoo/uxelle.art" alt="skills.sh install count for suptoo/uxelle.art" width="120" height="20" loading="lazy"></a></p>
 </section>
 
 </main>
 
 <footer class="footer">
   <p class="footer-brand">uxelle<span class="brand-dot">.art</span></p>
-  <p>Built by Umor Faruk Supto. MIT licensed. The GTA-style skill is inspired by a mood and uses no publisher assets.</p>
+  <p>Built by Umor Faruk Supto. MIT licensed. The GTA-style skill is inspired by a mood and uses no publisher assets. All characters and titles shown are original.</p>
   <nav aria-label="Footer">
     <a href="https://github.com/suptoo/uxelle.art" rel="noopener">GitHub</a>
-    <a href="https://skills.sh/suptoo/uxelle.art" rel="noopener">skills.sh</a>
+    <a href="https://www.skills.sh/suptoo/uxelle.art" rel="noopener">skills.sh</a>
     <a href="https://github.com/suptoo/uxelle.art/blob/main/LICENSE" rel="noopener">License</a>
   </nav>
 </footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="palm" viewBox="0 0 200 400">
+      <path d="M96 400 C100 300 104 200 112 110" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+      <path d="M112 110 C80 60 40 60 6 96 C46 82 80 86 112 110Z M112 110 C90 40 60 14 20 20 C60 34 88 62 112 110Z M112 110 C120 40 150 12 194 24 C152 36 130 64 112 110Z M112 110 C146 60 186 64 198 100 C160 84 136 90 112 110Z M112 110 C70 120 40 150 36 190 C62 150 88 132 112 110Z M112 110 C150 124 176 154 176 196 C158 156 136 130 112 110Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
 
 <script src="/main.js" defer></script>
 </body>
