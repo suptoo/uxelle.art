@@ -3,10 +3,10 @@
 **Design like a studio. Validate like an engineer.**
 An Agent Skill that makes AI coding agents ship interfaces that look hand-crafted, not AI-generated. Website: [uxelle.art](https://uxelle.art)
 
-[![skills.sh](https://skills.sh/b/umorfaruksupto/uxelle.art)](https://skills.sh/umorfaruksupto/uxelle.art)
+[![skills.sh](https://skills.sh/b/suptoo/uxelle.art)](https://skills.sh/suptoo/uxelle.art)
 
 ```bash
-npx skills add umorfaruksupto/uxelle.art
+npx skills add suptoo/uxelle.art
 ```
 
 Works with Claude Code, Cursor, Codex, OpenCode, Gemini CLI, GitHub Copilot, Windsurf and every other agent that supports the open [Agent Skills](https://agentskills.io) format.
@@ -17,11 +17,11 @@ Works with Claude Code, Cursor, Codex, OpenCode, Gemini CLI, GitHub Copilot, Win
 
 | Skill | Install | Use for |
 |---|---|---|
-| `uxelle` | `npx skills add umorfaruksupto/uxelle.art --skill uxelle` | Core studio-grade UI design with the 8-stage validate loop |
-| `uxelle-gta6` | `npx skills add umorfaruksupto/uxelle.art --skill uxelle-gta6` | Cinematic open-world game-trailer sites (neon sunset, bold type, trailer pacing) |
-| `uxelle-storytale` | `npx skills add umorfaruksupto/uxelle.art --skill uxelle-storytale` | 3D cartoon storybook sites with chapters, characters and scroll narrative |
+| `uxelle` | `npx skills add suptoo/uxelle.art --skill uxelle` | Core studio-grade UI design with the 8-stage validate loop |
+| `uxelle-gta6` | `npx skills add suptoo/uxelle.art --skill uxelle-gta6` | Cinematic open-world game-trailer sites (neon sunset, bold type, trailer pacing) |
+| `uxelle-storytale` | `npx skills add suptoo/uxelle.art --skill uxelle-storytale` | 3D cartoon storybook sites with chapters, characters and scroll narrative |
 
-Install all three: `npx skills add umorfaruksupto/uxelle.art --all`. Skill names are lowercase with hyphens, as the Agent Skills spec requires.
+Install all three: `npx skills add suptoo/uxelle.art --all`. Skill names are lowercase with hyphens, as the Agent Skills spec requires.
 
 ## What it does
 
@@ -65,9 +65,9 @@ python3 skills/uxelle/scripts/slop_scan.py examples/clean --tokens examples/clea
 
 | Agent / tool | How |
 |---|---|
-| Any Agent Skills agent | `npx skills add umorfaruksupto/uxelle.art` (add `-g` for global, `-a claude-code` etc. to target one agent) |
-| Claude Code (plugin) | `/plugin marketplace add umorfaruksupto/uxelle.art` then `/plugin install uxelle@uxelle` |
-| Claude Code (manual) | `git clone https://github.com/umorfaruksupto/uxelle.art && cp -r uxelle.art/skills/* ~/.claude/skills/` |
+| Any Agent Skills agent | `npx skills add suptoo/uxelle.art` (add `-g` for global, `-a claude-code` etc. to target one agent) |
+| Claude Code (plugin) | `/plugin marketplace add suptoo/uxelle.art` then `/plugin install uxelle@uxelle` |
+| Claude Code (manual) | `git clone https://github.com/suptoo/uxelle.art && cp -r uxelle.art/skills/* ~/.claude/skills/` |
 | Claude.ai / Claude app | Download `uxelle.skill` from Releases → Settings → Capabilities → Skills → upload |
 | Cursor / Windsurf / Copilot / others without skill support | Point the agent at `AGENTS.md`, or copy `skills/uxelle/SKILL.md` into the tool's rules file and keep the folder in the repo |
 
